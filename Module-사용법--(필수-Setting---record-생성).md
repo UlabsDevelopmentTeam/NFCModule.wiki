@@ -1,7 +1,16 @@
-# 1. Permission
+# 1. 사용하기 위해 반드시 필요한 Setting
  - NFC 기능을 사용하기 위해서는 반드시 아래의 권한을 Manifest에 등록해야한다.
 <pre><code>
     &lt;uses-permission android:name="android.permission.NFC" /&gt;
+</code></pre>
+ - NFC tag, Android Beam을 read/write 하는 Activity에 반드시 NFC 기능을 제공하는 지에 대한 Checking을 수행해야 한다.<br>
+(onCreate()에서 수행하는 것이 좋다.)
+<pre><code>
+    if(!NFCManager.getInstance().checkNFCFeature(this)){
+            Toast.makeText(this, "No NFC feature...", Toast.LENGTH_LONG).show();
+            finish();
+            return;
+        }
 </code></pre>
 
 # 2. NFCManager class
