@@ -137,4 +137,4 @@ AAR의 경우 intentFilter를 적용하지 않아도 작동한다. 그런데 만
       &lt;data android:mimeType="application/com.ulabs.oh_edu_kma.ms"/&gt;
     &lt;/intent-filter&gt;
 </code></pre>
-
+※ 유의사항 - 만약 Tag정보에 AAR뿐만 아니라 다른 종류의 record가 포함되는 경우(예를 들어, text/plain 방식) AAR record를 첫번째로 등록하면 안된다. 이런 경우 가장 마지막 record로 AAR을 추가하는 것을 추천한다.
