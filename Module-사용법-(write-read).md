@@ -32,3 +32,21 @@ write API는 예시의 text/plain 방식 외에 mimeType, AbsoluteURI, WellKnown
     }
 </code></pre>
 ## Read
+ - NFC Tag 정보가 들어있는 intent를 이용하여 Tag객체를 얻는다.
+ - NFCManager 에서 제공하는 read() api를 활용하여 NdefRecord 객체를 얻을 수 있다.
+<pre><code>
+    @Override
+    protected void onNewIntent(Intent intent) {
+        Tag tag = intent.getParcelableExtra(NfcAdapter.EXTRA_TAG);
+        NdefRecord[] records = NFCManager.getInstance().read(tag);
+        
+        //읽은 데이터를 처리하는 예시
+        if(records != null){
+            for (NdefRecord record : records) {
+                text_nfc_records.append(new String(record.getType(), Charset.forName("UTF-8")) + "\n" + new String(record.getPayload(), Charset.forName("UTF-8"))
+                        + "\n==============\n"
+                );
+            }
+        }
+    }
+</code></pre>
