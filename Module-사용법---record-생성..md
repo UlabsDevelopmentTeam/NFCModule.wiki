@@ -98,7 +98,7 @@ NdefRecord[] wellKnownURIRecords
       &lt;category android:name="android.intent.category.DEFAULT"/&gt;
       &lt;data android:scheme="http"
                android:host="www.google.com
-               android:pathPrefix="/"/&gt;
+               android:pathPrefix=""/&gt;
     &lt;/intent-filter&gt;
 </code></pre>
 ※ 유의사항 - 이 방식으로 만든 uri로 web browser를 띄우려면 반드시 첫 번째 record에 등록해야한다. 그렇지 않으면 작동하지 않는다.
