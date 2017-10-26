@@ -13,7 +13,7 @@
         }
 </code></pre>
 
-# 2. NFCManager class
+# 2. NFCManager class를 이용한 record 생성
  - NdefRecord객체를 생성하고, 이를 read, write 하는 Util 클래스이다.
  - 이 클래스는 싱글톤으로 구성되어 있다. 다음과 같이 호출하면 된다.
 <pre><code>
