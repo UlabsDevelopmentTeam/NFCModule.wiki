@@ -6,6 +6,7 @@
  - Module사용법에 나와 있는 대로 NdefRecord 객체를 생성한다.
  - NFCManager 에서 제공하는 beamMessage()를 이용하여 Message를 보낼 준비를 한다.
  - 아래 예시는 click event 시 Message를 생성하는 소스코드이다.
+ - 메시지를 생성한 다음 장비 뒷면을 밀착시키면 Beam에 의한 데이터 전달이 시작된다.
 <pre><code>
     public void onClick(View v){
         switch (v.getId()){
